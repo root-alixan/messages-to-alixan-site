@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mənə mesaj yaz</title>
+
+<style>
+    body {
+        background: #f4f4f4;
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        padding-top: 60px;
+    }
+
+    .container {
+        background: #fff;
+        width: 90%;
+        max-width: 420px;
+        padding: 30px;
+        border-radius: 14px;
+        box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+        text-align: center;
+    }
+
+    h2 {
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+    textarea {
+        width: 100%;
+        border: 2px solid #ddd;
+        border-radius: 10px;
+        padding: 12px;
+        font-size: 16px;
+        outline: none;
+        resize: none;
+        transition: 0.2s;
+    }
+
+    textarea:focus {
+        border-color: #6c63ff;
+    }
+
+    button {
+        margin-top: 15px;
+        width: 100%;
+        padding: 12px;
+        background: #6c63ff;
+        color: white;
+        font-size: 17px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    button:hover {
+        background: #5851db;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>Haqqımda nə düşünürsən? 💬</h2>
+
+    <form action="https://formsubmit.co/talekh.adigozalov@mail.ru" method="POST">
+        <textarea name="message" rows="6" placeholder="Buraya yaz..." required></textarea>
+
+        <input type="hidden" name="_captcha" value="false">
+
+        <button type="submit">Göndər</button>
+    </form>
+</div>
+
+</body>
+</html>
